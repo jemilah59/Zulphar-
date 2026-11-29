@@ -1,8 +1,9 @@
-/* Zulphar - Stage 2: Qur'an list and reader */
+/* Zulphar - Stage 2: Qur'an list and reader (with transliteration) */
 (function () {
   var API = 'https://api.alquran.cloud/v1/';
   var CACHE = 'zulphar-quran-v1';
-  var EDS = 'quran-uthmani,en.sahih';
+  var EDS3 = 'quran-uthmani,en.sahih,en.transliteration';
+  var EDS2 = 'quran-uthmani,en.sahih';
   var token = 0;
 
   /* styles for this section */
@@ -19,13 +20,17 @@
     '.qhead{text-align:center}' +
     '.qhead .ar{display:block;font-size:2.2rem;white-space:normal}' +
     '.qhead h2{margin:4px 0}' +
+    '.tgrow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}' +
     '.tog{min-height:44px;padding:0 16px;border:2px solid var(--green);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-weight:700;cursor:pointer;margin-top:10px}' +
     '.bis{text-align:center;margin:8px 0}' +
     '.ayah{padding:14px 0;border-bottom:1px solid var(--edge)}' +
     '.aya{font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic",serif;font-size:2rem;line-height:2.3;margin:0;text-align:right}' +
     '.aya .no{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;margin:0 8px;border:2px solid var(--gold);border-radius:50%;font:700 .8rem "Segoe UI",Arial,sans-serif}' +
+    '.tr{margin:2px 0 6px;font-style:italic;font-size:1.1rem;color:var(--green)}' +
+    ':root[data-theme="dark"] .tr{color:var(--gold)}' +
     '.mean{margin:4px 0 0;color:var(--ink)}' +
     '.hide-en .mean{display:none}' +
+    '.hide-tr .tr{display:none}' +
     '.qnav{display:flex;gap:12px;margin-top:18px}' +
     '.qnav .btn{flex:1;min-height:56px}' +
     '.qnote{font-size:.85rem;color:var(--muted);margin-top:16px}';
@@ -34,6 +39,8 @@
   function esc(s) {
     return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   }
+  function pref(k) { try { return localStorage.getItem(k) !== 'off'; } catch (e) { return true; } }
+  function setPref(k, on) { try { localStorage.setItem(k, on ? 'on' : 'off'); } catch (e) {} }
 
   /* get data: use the saved copy if we have one, otherwise download it and save it */
   function getJSON(url) {
@@ -48,6 +55,13 @@
           return res.json();
         });
       });
+    });
+  }
+
+  /* try with transliteration first; if that is not available, use Arabic + English only */
+  function loadSurah(n) {
+    return getJSON(API + 'surah/' + n + '/editions/' + EDS3).catch(function () {
+      return getJSON(API + 'surah/' + n + '/editions/' + EDS2);
     });
   }
 
@@ -94,36 +108,50 @@
     for (var i = 0; i < data.length; i++) if (data[i].edition.identifier === id) return data[i];
     return null;
   }
+  function cut(text, prefix) {
+    if (prefix && text.indexOf(prefix) === 0) return text.slice(prefix.length).trim();
+    return text;
+  }
+  function first(ed) { return ed ? ed.ayahs[0].text.trim() : ''; }
 
   function showSurah(box, n, t) {
     box.innerHTML = '<p class="muted">Loading...</p>';
-    var jobs = [getJSON(API + 'surah/' + n + '/editions/' + EDS)];
-    if (n !== 1 && n !== 9) jobs.push(getJSON(API + 'surah/1/editions/' + EDS));
+    var jobs = [loadSurah(n)];
+    if (n !== 1 && n !== 9) jobs.push(loadSurah(1));
     Promise.all(jobs).then(function (r) {
       if (t !== token) return;
       var ar = pick(r[0].data, 'quran-uthmani');
       var en = pick(r[0].data, 'en.sahih');
-      var fa = r[1] ? pick(r[1].data, 'quran-uthmani') : null;
-      var faEn = r[1] ? pick(r[1].data, 'en.sahih') : null;
-      var bisAr = fa ? fa.ayahs[0].text.trim() : '';
+      var tr = pick(r[0].data, 'en.transliteration');
+      var fData = r[1] ? r[1].data : [];
+      var bisAr = first(pick(fData, 'quran-uthmani'));
+      var bisEn = first(pick(fData, 'en.sahih'));
+      var bisTr = first(pick(fData, 'en.transliteration'));
       var stripped = false;
       var html = '';
       ar.ayahs.forEach(function (a, i) {
         var text = a.text;
-        if (i === 0 && bisAr && text.indexOf(bisAr) === 0) {
-          text = text.slice(bisAr.length).trim();
-          stripped = true;
+        var enText = en.ayahs[i].text;
+        var trText = tr ? tr.ayahs[i].text : '';
+        if (i === 0) {
+          var c = cut(text, bisAr);
+          if (c !== text) { stripped = true; text = c; }
+          enText = cut(enText, bisEn);
+          trText = cut(trText, bisTr);
         }
         html += '<div class="ayah"><p class="aya" lang="ar" dir="rtl">' + esc(text) +
           '<span class="no">' + a.numberInSurah + '</span></p>' +
-          '<p class="mean">' + esc(en.ayahs[i].text) + '</p></div>';
+          (tr ? '<p class="tr">' + esc(trText) + '</p>' : '') +
+          '<p class="mean">' + esc(enText) + '</p></div>';
       });
       var bis = '';
       if (stripped) {
         bis = '<div class="bis"><p class="aya" lang="ar" dir="rtl" style="text-align:center">' + esc(bisAr) + '</p>' +
-          '<p class="mean">' + esc(faEn.ayahs[0].text) + '</p></div>';
+          (tr && bisTr ? '<p class="tr">' + esc(bisTr) + '</p>' : '') +
+          '<p class="mean">' + esc(bisEn) + '</p></div>';
       }
-      var showEn = (function () { try { return localStorage.getItem('qen') !== 'off'; } catch (e) { return true; } })();
+      var showEn = pref('qen');
+      var showTr = pref('qtr');
       var nav = '<div class="qnav">' +
         (n > 1 ? '<a class="btn" href="#/quran/' + (n - 1) + '">Previous</a>' : '') +
         '<a class="btn" href="#/quran">All surahs</a>' +
@@ -132,21 +160,24 @@
         '<div class="card qhead"><span class="ar" lang="ar" dir="rtl">' + esc(ar.name) + '</span>' +
         '<h2>' + n + '. ' + esc(ar.englishName) + '</h2>' +
         '<div class="muted">' + esc(ar.englishNameTranslation) + ' - ' + esc(ar.revelationType) + ' - ' + ar.numberOfAyahs + ' ayahs</div>' +
-        '<button class="tog" id="togen"></button></div>' +
+        '<div class="tgrow">' + (tr ? '<button class="tog" id="togtr"></button>' : '') +
+        '<button class="tog" id="togen"></button></div></div>' +
         '<div id="ayahs" class="card">' + bis + html + '</div>' + nav +
         '<p class="qnote">English is a translation of the meaning, not the Qur\'an itself. ' +
-        'Arabic: Tanzil text (Uthmani). English: Saheeh International. Both come from AlQuran Cloud (alquran.cloud).</p>';
-      var tog = document.getElementById('togen');
+        'Transliteration helps you read the Arabic in English letters, but it is not exact pronunciation. ' +
+        'Please learn recitation with a teacher. ' +
+        'Arabic: Tanzil text (Uthmani). English: Saheeh International. All from AlQuran Cloud (alquran.cloud).</p>';
       var ay = document.getElementById('ayahs');
+      var btnEn = document.getElementById('togen');
+      var btnTr = document.getElementById('togtr');
       function paint() {
         ay.classList.toggle('hide-en', !showEn);
-        tog.textContent = showEn ? 'English meaning: On' : 'English meaning: Off';
+        ay.classList.toggle('hide-tr', !showTr);
+        btnEn.textContent = showEn ? 'English meaning: On' : 'English meaning: Off';
+        if (btnTr) btnTr.textContent = showTr ? 'Transliteration: On' : 'Transliteration: Off';
       }
-      tog.onclick = function () {
-        showEn = !showEn;
-        try { localStorage.setItem('qen', showEn ? 'on' : 'off'); } catch (e) {}
-        paint();
-      };
+      btnEn.onclick = function () { showEn = !showEn; setPref('qen', showEn); paint(); };
+      if (btnTr) btnTr.onclick = function () { showTr = !showTr; setPref('qtr', showTr); paint(); };
       paint();
       $('title').textContent = ar.englishName;
       window.scrollTo(0, 0);
