@@ -72,4 +72,17 @@ function render() {
   $('back').hidden = (r === '');
   var links = document.querySelectorAll('.bottom a');
   for (var i = 0; i < links.length; i++) {
-    links[i].classList.tog
+    links[i].classList.toggle('on', links[i].getAttribute('data-r') === r);
+  }
+  window.scrollTo(0, 0);
+}
+$('back').onclick = function () {
+  if (history.length > 1) history.back(); else location.hash = '#/';
+};
+window.addEventListener('hashchange', render);
+render();
+
+/* ---- offline support ---- */
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js'); });
+}
