@@ -1,0 +1,13 @@
+{
+  "name": "Zulphar",
+  "short_name": "Zulphar",
+  "description": "Learn. Listen. Grow.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f0df",
+  "theme_color": "#14412c",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
