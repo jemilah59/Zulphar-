@@ -1,0 +1,6 @@
+{
+  "items": [
+    { "type": "Reminder", "text": "Placeholder reminder. Replace this with your own short reminder.", "source": "" },
+    { "type": "Dua", "text": "Placeholder dua. Replace this with a dua you have checked.", "source": "Write the source here" }
+  ]
+}
