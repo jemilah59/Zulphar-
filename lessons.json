@@ -1,0 +1,25 @@
+{
+  "topics": [
+    "Aqeedah",
+    "Salah",
+    "Taharah",
+    "Qur'an and Tafsir",
+    "Hadith",
+    "Seerah",
+    "Duas and Dhikr",
+    "Islamic manners and character",
+    "Women's Islamic knowledge"
+  ],
+  "lessons": [
+    {
+      "topic": "Aqeedah",
+      "title": "Placeholder lesson title",
+      "text": "Write your lesson here.\n\nPress Enter twice to start a new paragraph.",
+      "evidence": [
+        { "type": "Qur'an", "ref": "Surah name and verse number", "arabic": "", "text": "Write the translation of the verse here." },
+        { "type": "Hadith", "ref": "Collection and number", "arabic": "", "text": "Write the hadith here.", "grading": "Write the grading here" }
+      ],
+      "sources": ["Name of the book or website"]
+    }
+  ]
+}
