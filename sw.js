@@ -1,5 +1,5 @@
 /* Saves the site on the phone so it opens offline. */
-var CACHE = 'zulphar-v1';
+var CACHE = 'zulphar-v2';
 var FILES = ['./', 'index.html', 'style.css', 'app.js', 'manifest.json', 'icon.svg'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }));
@@ -11,11 +11,11 @@ self.addEventListener('activate', function (e) {
   }));
   self.clients.claim();
 });
-/* Online: get the newest file and save a copy. Offline: use the saved copy. */
+/* Online: always check for the newest file and save a copy. Offline: use the saved copy. */
 self.addEventListener('fetch', function (e) {
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
   e.respondWith(
-    fetch(e.request).then(function (res) {
+    fetch(e.request, { cache: 'no-cache' }).then(function (res) {
       var copy = res.clone();
       caches.open(CACHE).then(function (c) { c.put(e.request, copy); });
       return res;
