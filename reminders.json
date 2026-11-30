@@ -1,6 +1,28 @@
 {
   "items": [
-    { "type": "Reminder", "text": "Placeholder reminder. Replace this with your own short reminder.", "source": "" },
-    { "type": "Dua", "text": "Placeholder dua. Replace this with a dua you have checked.", "source": "Write the source here" }
+    { "type": "Reminder", "text": "After hardship comes ease. Keep going.", "source": "Qur'an 94:5-6" },
+    { "type": "Reminder", "text": "Allah never asks of you more than you can bear.", "source": "Qur'an 2:286" },
+    { "type": "Reminder", "text": "Hearts find rest in remembering Allah. Say SubhanAllah, Alhamdulillah or Allahu Akbar today.", "source": "Qur'an 13:28" },
+    { "type": "Reminder", "text": "Remember Allah, and He will remember you.", "source": "Qur'an 2:152" },
+    { "type": "Reminder", "text": "Whoever fears Allah, He opens a way out for them.", "source": "Qur'an 65:2-3" },
+    { "type": "Reminder", "text": "Never lose hope in Allah's mercy. He forgives when we return to Him.", "source": "Qur'an 39:53" },
+    { "type": "Reminder", "text": "Allah is near and answers those who call on Him. Make dua today.", "source": "Qur'an 2:186" },
+    { "type": "Reminder", "text": "Be grateful. Gratitude brings more blessings.", "source": "Qur'an 14:7" },
+    { "type": "Reminder", "text": "Be patient. Allah is with those who are patient.", "source": "Qur'an 2:153" },
+    { "type": "Reminder", "text": "Do not lose heart or be sad. Hold on to your faith.", "source": "Qur'an 3:139" },
+    { "type": "Reminder", "text": "Guard your five daily prayers.", "source": "Qur'an 2:238" },
+    { "type": "Reminder", "text": "Allah is enough for us, and He is the best protector.", "source": "Qur'an 3:173" },
+    { "type": "Reminder", "text": "Speak kindly to people.", "source": "Qur'an 2:83" },
+    { "type": "Reminder", "text": "Be good and kind to your parents.", "source": "Qur'an 17:23" },
+    { "type": "Reminder", "text": "Allah loves those who turn back to Him and keep themselves clean.", "source": "Qur'an 2:222" },
+    { "type": "Reminder", "text": "Prayer keeps a person away from shameful and evil deeds.", "source": "Qur'an 29:45" },
+    { "type": "Reminder", "text": "Speak good, or keep silent. Be kind to your neighbour and generous to your guest.", "source": "Sahih al-Bukhari 6018 and Sahih Muslim 47 (meaning in brief)" },
+    { "type": "Reminder", "text": "The best of you are those who learn the Qur'an and teach it.", "source": "Sahih al-Bukhari 5027 (meaning in brief)" },
+    { "type": "Reminder", "text": "Actions are judged by intentions. Renew your intention for Allah's sake today.", "source": "Sahih al-Bukhari 1 and Sahih Muslim 1907 (meaning in brief)" },
+    { "type": "Dua", "text": "Our Lord, give us good in this world and good in the Hereafter, and protect us from the Fire.", "source": "Qur'an 2:201" },
+    { "type": "Dua", "text": "My Lord, increase me in knowledge.", "source": "Qur'an 20:114" },
+    { "type": "Dua", "text": "Our Lord, do not let our hearts turn away after You have guided us, and grant us mercy from You.", "source": "Qur'an 3:8" },
+    { "type": "Dua", "text": "There is no god but You. Glory be to You. Indeed I was among the wrongdoers.", "source": "Qur'an 21:87" },
+    { "type": "Dua", "text": "Our Lord, we have wronged ourselves. If You do not forgive us and have mercy on us, we will be among the losers.", "source": "Qur'an 7:23" }
   ]
 }
