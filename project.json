@@ -1,0 +1,14 @@
+{
+  "pricePerDate": 50,
+  "currency": "₦",
+  "datesFunded": 0,
+  "datesDelivered": 0,
+  "goalDates": 1000,
+  "bank": {
+    "bankName": "PalmPay",
+    "accountName": "Jemilah Imam",
+    "accountNumber": "9034120406"
+  },
+  "whatsapp": "2349034120406",
+  "requestForm": "PASTE-YOUR-GOOGLE-FORM-LINK-HERE"
+}
