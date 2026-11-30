@@ -13,13 +13,140 @@
   "lessons": [
     {
       "topic": "Aqeedah",
-      "title": "Placeholder lesson title",
-      "text": "Write your lesson here.\n\nPress Enter twice to start a new paragraph.",
+      "title": "The six pillars of faith (Iman)",
+      "text": "Iman means believing in the heart, saying it with the tongue and acting on it. In the famous Hadith of Jibril (Gabriel), the Prophet (peace be upon him) explained faith as believing in six things.\n\n1. Allah: that He alone is our Lord and the only One worthy of worship.\n2. His angels: honoured servants of Allah who obey Him.\n3. His books: the revelations sent to the messengers. The Qur'an is the final one.\n4. His messengers: from Adam to Muhammad (peace be upon them), who is the last of the prophets.\n5. The Last Day: the resurrection, the reckoning, Paradise and the Fire.\n6. The decree (qadar): that everything happens by Allah's knowledge and will, while we are still responsible for our choices.",
       "evidence": [
-        { "type": "Qur'an", "ref": "Surah name and verse number", "arabic": "", "text": "Write the translation of the verse here." },
-        { "type": "Hadith", "ref": "Collection and number", "arabic": "", "text": "Write the hadith here.", "grading": "Write the grading here" }
+        { "type": "Qur'an", "ref": "2:285", "arabic": "", "text": "" },
+        { "type": "Qur'an", "ref": "112:1-4", "arabic": "", "text": "" },
+        { "type": "Hadith", "ref": "Sahih Muslim 8 (also Sahih al-Bukhari 50)", "arabic": "", "text": "Meaning in brief: Jibril came in the form of a man and asked the Prophet (peace be upon him) about Islam, faith and excellence (ihsan). About faith, the Prophet said it is to believe in Allah, His angels, His books, His messengers, the Last Day and the decree of good and bad. Afterwards he told the Companions that the visitor was Jibril, who came to teach them their religion.", "grading": "Sahih (narrated in Sahih Muslim and Sahih al-Bukhari)" }
       ],
-      "sources": ["Name of the book or website"]
+      "sources": [
+        "Sahih Muslim 8 and Sahih al-Bukhari 50 (read the full text on sunnah.com)",
+        "Qur'an verses are loaded live from AlQuran Cloud (Tanzil text, Saheeh International translation)"
+      ]
+    },
+    {
+      "topic": "Salah",
+      "title": "The five daily prayers",
+      "text": "Salah is the second pillar of Islam. Allah made five prayers obligatory every day and night: Fajr (dawn), Dhuhr (midday), Asr (afternoon), Maghrib (just after sunset) and Isha (night). Each prayer has its own time, so a Muslim prays each one within its time.\n\nBefore praying you need wudu (ablution), a clean body, clothes and place, covered private parts (awrah), facing the Qiblah (the direction of the Ka'bah in Makkah) and the intention to pray.\n\nThe Prophet (peace be upon him) compared the five prayers to bathing in a river at your door five times a day, so that no dirt remains. Scholars explain that this mainly refers to minor sins, which is why major sins need sincere repentance.\n\nTip for beginners: learn the steps of the prayer with a teacher and pray on time first, then add extra prayers little by little.",
+      "evidence": [
+        { "type": "Qur'an", "ref": "4:103", "arabic": "", "text": "" },
+        { "type": "Qur'an", "ref": "2:238", "arabic": "", "text": "" },
+        { "type": "Hadith", "ref": "Sahih al-Bukhari 8 and Sahih Muslim 16", "arabic": "", "text": "Meaning in brief: Islam is built on five things: the testimony that there is no god but Allah and that Muhammad is His messenger, establishing the prayer, giving zakat, Hajj to the House, and fasting in Ramadan.", "grading": "Sahih (agreed upon: Bukhari and Muslim)" },
+        { "type": "Hadith", "ref": "Sahih al-Bukhari 528 and Sahih Muslim 667", "arabic": "", "text": "Meaning in brief: the Prophet asked the Companions whether any dirt would remain on a person who bathes five times a day in a river at his door. They said no. He said this is like the five prayers, by which Allah erases sins.", "grading": "Sahih (agreed upon: Bukhari and Muslim)" }
+      ],
+      "sources": [
+        "Sahih al-Bukhari 8, 528 and Sahih Muslim 16, 667 (sunnah.com)",
+        "Qur'an verses are loaded live from AlQuran Cloud"
+      ]
+    },
+    {
+      "topic": "Taharah",
+      "title": "How to perform wudu",
+      "text": "Wudu (ablution) is the washing needed before prayer. Allah describes it in the Qur'an, and the Prophet (peace be upon him) showed it through his actions. A common way to do it, following the description of Uthman (may Allah be pleased with him):\n\n1. Make the intention in your heart and say Bismillah.\n2. Wash both hands up to the wrists, three times.\n3. Rinse your mouth, then sniff water into your nose and blow it out, three times.\n4. Wash your face, three times.\n5. Wash your right arm up to and including the elbow, then the left, three times each.\n6. Wipe your head once with wet hands. Many scholars also include wiping the ears.\n7. Wash your right foot up to and including the ankle, then the left, three times each.\n\nWudu is broken by things like using the toilet, passing wind, deep sleep and losing consciousness. Scholars differ on a few other matters, so ask a teacher who follows your madhhab.\n\nThe Prophet also taught that cleanliness is half of faith.",
+      "evidence": [
+        { "type": "Qur'an", "ref": "5:6", "arabic": "", "text": "" },
+        { "type": "Qur'an", "ref": "2:222", "arabic": "", "text": "" },
+        { "type": "Hadith", "ref": "Sahih al-Bukhari 159 and Sahih Muslim 226", "arabic": "", "text": "Meaning in brief: Uthman made wudu in front of people the way he had seen the Prophet do it. Then he said the Prophet taught that whoever makes wudu like this and prays two rak'ahs without letting his mind wander, his previous sins are forgiven.", "grading": "Sahih (agreed upon: Bukhari and Muslim)" },
+        { "type": "Hadith", "ref": "Sahih Muslim 223", "arabic": "", "text": "Meaning in brief: the Prophet said that cleanliness is half of faith.", "grading": "Sahih (narrated in Sahih Muslim)" }
+      ],
+      "sources": [
+        "Sahih al-Bukhari 159, Sahih Muslim 226 and 223 (sunnah.com)",
+        "Qur'an verses are loaded live from AlQuran Cloud"
+      ]
+    },
+    {
+      "topic": "Qur'an and Tafsir",
+      "title": "Learning and understanding the Qur'an",
+      "text": "The Qur'an is the word of Allah. It was revealed to the Prophet (peace be upon him) over about 23 years. Allah asks four things of us: to recite it, to reflect on it, to act on it and to teach it.\n\nTafsir means explaining the meaning of the Qur'an. Scholars such as Ibn Taymiyyah explained the best order for understanding a verse: first the Qur'an explains itself, then the authentic Sunnah, then the statements of the Companions, then the Successors, along with the Arabic language.\n\nFor beginners: read a trusted translation together with a trusted tafsir, such as Tafsir Ibn Kathir or Tafsir as-Sa'di. Do not explain the Qur'an by personal opinion alone. If a verse is hard to understand, ask someone qualified.",
+      "evidence": [
+        { "type": "Qur'an", "ref": "54:17", "arabic": "", "text": "" },
+        { "type": "Qur'an", "ref": "4:82", "arabic": "", "text": "" },
+        { "type": "Qur'an", "ref": "38:29", "arabic": "", "text": "" },
+        { "type": "Hadith", "ref": "Sahih al-Bukhari 5027", "arabic": "", "text": "Meaning in brief: the Prophet said that the best of you are those who learn the Qur'an and teach it.", "grading": "Sahih (narrated in Sahih al-Bukhari)" }
+      ],
+      "sources": [
+        "Sahih al-Bukhari 5027 (sunnah.com)",
+        "Ibn Taymiyyah, Muqaddimah fi Usul at-Tafsir (the principles of tafsir)",
+        "Qur'an verses are loaded live from AlQuran Cloud"
+      ]
+    },
+    {
+      "topic": "Hadith",
+      "title": "What is hadith? Understanding grades",
+      "text": "A hadith is a report of the words, actions, approvals or description of the Prophet (peace be upon him). The Sunnah is his way. Every hadith has two parts: the isnad (the chain of narrators) and the matn (the text).\n\nScholars checked narrators for honesty and memory, and gave each hadith a grade: Sahih (authentic), Hasan (good), Da'if (weak) and Mawdu' (fabricated).\n\nThe six famous collections are Sahih al-Bukhari, Sahih Muslim, Sunan Abi Dawud, Jami' at-Tirmidhi, Sunan an-Nasa'i and Sunan Ibn Majah. Bukhari and Muslim are the most trusted.\n\nTip: before you share a hadith, check its source and its grade. Weak and fabricated sayings spread easily on social media.",
+      "evidence": [
+        { "type": "Qur'an", "ref": "59:7", "arabic": "", "text": "" },
+        { "type": "Qur'an", "ref": "4:80", "arabic": "", "text": "" },
+        { "type": "Hadith", "ref": "Sahih al-Bukhari 1 and Sahih Muslim 1907 (an example of how to cite a hadith)", "arabic": "", "text": "Meaning in brief: actions are judged by their intentions, and each person will have what he intended.", "grading": "Sahih (agreed upon: Bukhari and Muslim)" }
+      ],
+      "sources": [
+        "Sahih al-Bukhari 1 and Sahih Muslim 1907 (sunnah.com)",
+        "Qur'an verses are loaded live from AlQuran Cloud"
+      ]
+    },
+    {
+      "topic": "Seerah",
+      "title": "The life of the Prophet (peace be upon him) in short",
+      "text": "Dates in the Christian calendar (CE) are approximate.\n\n- He was born in Makkah around 570 CE, in the Year of the Elephant. His father Abdullah died before his birth, his mother Aminah died when he was about six, and he was raised by his grandfather Abdul-Muttalib and then his uncle Abu Talib.\n- He became known among his people as the truthful and trustworthy.\n- At about 25 he married Khadijah (may Allah be pleased with her).\n- At about 40, in the Cave of Hira, Jibril brought the first revelation.\n- He called people to Islam, first quietly and then openly, and faced harsh persecution.\n- In 622 CE he made the Hijrah (migration) to Madinah. This is the start of the Islamic calendar.\n- Key events: the Battle of Badr (2 AH), the conquest of Makkah (8 AH) and the Farewell Hajj (10 AH).\n- He passed away in 11 AH (632 CE), aged 63.",
+      "evidence": [
+        { "type": "Qur'an", "ref": "96:1-5", "arabic": "", "text": "" },
+        { "type": "Qur'an", "ref": "33:21", "arabic": "", "text": "" },
+        { "type": "Qur'an", "ref": "21:107", "arabic": "", "text": "" },
+        { "type": "Hadith", "ref": "Sahih al-Bukhari 3 and Sahih Muslim 160", "arabic": "", "text": "Meaning in brief: Aisha described how revelation began with true dreams. Then the Prophet loved to be alone in the Cave of Hira. Jibril came and told him to read. He returned to Khadijah trembling, and she comforted him and reassured him.", "grading": "Sahih (agreed upon: Bukhari and Muslim)" }
+      ],
+      "sources": [
+        "Sahih al-Bukhari 3 and Sahih Muslim 160 (sunnah.com)",
+        "Ibn Hisham, As-Sirah an-Nabawiyyah (the biography of the Prophet)",
+        "Qur'an verses are loaded live from AlQuran Cloud"
+      ]
+    },
+    {
+      "topic": "Duas and Dhikr",
+      "title": "The power of remembering Allah",
+      "text": "Dhikr means remembering Allah with the tongue and the heart. Allah tells us that hearts find rest in His remembrance.\n\nEasy dhikr for every day: SubhanAllah (Glory be to Allah), Alhamdulillah (All praise is for Allah), Allahu Akbar (Allah is the Greatest), La ilaha illa Allah (There is no god but Allah) and Astaghfirullah (I ask Allah for forgiveness).\n\nThe Prophet (peace be upon him) taught two phrases that are light on the tongue, heavy on the scale and beloved to Ar-Rahman: \"SubhanAllahi wa bihamdihi, SubhanAllahil-Azim\" (Glory be to Allah and praise Him; Glory be to Allah the Magnificent).\n\nDua means asking Allah. He invites us to call upon Him and promises to respond. Ask sincerely, with hope, and do not give up.",
+      "evidence": [
+        { "type": "Qur'an", "ref": "13:28", "arabic": "", "text": "" },
+        { "type": "Qur'an", "ref": "2:152", "arabic": "", "text": "" },
+        { "type": "Qur'an", "ref": "33:41", "arabic": "", "text": "" },
+        { "type": "Qur'an", "ref": "40:60", "arabic": "", "text": "" },
+        { "type": "Hadith", "ref": "Sahih al-Bukhari 6407", "arabic": "", "text": "Meaning in brief: the example of the one who remembers his Lord and the one who does not is like the living and the dead.", "grading": "Sahih (narrated in Sahih al-Bukhari)" },
+        { "type": "Hadith", "ref": "Sahih al-Bukhari 6406 and Sahih Muslim 2694", "arabic": "", "text": "Meaning in brief: two phrases are light on the tongue, heavy on the scale and beloved to Ar-Rahman: SubhanAllahi wa bihamdihi, SubhanAllahil-Azim.", "grading": "Sahih (agreed upon: Bukhari and Muslim)" }
+      ],
+      "sources": [
+        "Sahih al-Bukhari 6406, 6407 and Sahih Muslim 2694 (sunnah.com)",
+        "Qur'an verses are loaded live from AlQuran Cloud"
+      ]
+    },
+    {
+      "topic": "Islamic manners and character",
+      "title": "Good character (akhlaq)",
+      "text": "Allah praised the Prophet (peace be upon him) for his great character, and he is our example. Good character in Islam includes truthfulness, honesty, kindness, patience, humility and keeping promises. It also means respecting parents, neighbours and guests.\n\nThe Qur'an warns against mocking others, suspicion and backbiting. It teaches humility in how we walk and gentleness in how we speak.\n\nSimple ways to practise today:\n- Greet people with salam.\n- Speak good words, or stay silent.\n- Be kind to your neighbour.\n- Keep your promises.\n- Lower your voice and avoid arguing.",
+      "evidence": [
+        { "type": "Qur'an", "ref": "68:4", "arabic": "", "text": "" },
+        { "type": "Qur'an", "ref": "31:18-19", "arabic": "", "text": "" },
+        { "type": "Qur'an", "ref": "49:11", "arabic": "", "text": "" },
+        { "type": "Hadith", "ref": "Sahih al-Bukhari 6018 and Sahih Muslim 47", "arabic": "", "text": "Meaning in brief: whoever believes in Allah and the Last Day should speak good or keep silent, should be generous to his neighbour, and should honour his guest.", "grading": "Sahih (agreed upon: Bukhari and Muslim)" }
+      ],
+      "sources": [
+        "Sahih al-Bukhari 6018 and Sahih Muslim 47 (sunnah.com)",
+        "Qur'an verses are loaded live from AlQuran Cloud"
+      ]
+    },
+    {
+      "topic": "Women's Islamic knowledge",
+      "title": "Women and seeking knowledge",
+      "text": "The Qur'an speaks to men and women together about faith, worship and reward. Seeking knowledge is encouraged for everyone, and women in the time of the Prophet (peace be upon him) asked questions openly and learned their religion.\n\nIn one authentic narration, the women asked the Prophet to set aside a day for them, and he did so and taught them. Aisha (may Allah be pleased with her) became one of the greatest scholars of her time and narrated over two thousand hadith.\n\nNote: rulings on matters such as menstruation and post-natal bleeding need detailed study. This lesson does not cover them, so please ask a qualified teacher or scholar.",
+      "evidence": [
+        { "type": "Qur'an", "ref": "33:35", "arabic": "", "text": "" },
+        { "type": "Qur'an", "ref": "9:71", "arabic": "", "text": "" },
+        { "type": "Qur'an", "ref": "3:195", "arabic": "", "text": "" },
+        { "type": "Hadith", "ref": "Sahih al-Bukhari 101", "arabic": "", "text": "Meaning in brief: the women said to the Prophet that the men took up all his time, and asked him to set a day for them. He set a day, met them, advised them and taught them.", "grading": "Sahih (narrated in Sahih al-Bukhari)" }
+      ],
+      "sources": [
+        "Sahih al-Bukhari 101 (sunnah.com)",
+        "Qur'an verses are loaded live from AlQuran Cloud"
+      ]
     }
   ]
 }
