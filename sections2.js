@@ -60,7 +60,7 @@
   function scan() {
     var root = document.getElementById('sroot');
     if (!root) return;
-    var els = root.querySelectorAll('.muted');
+    var els = root.querySelectorAll('.muted, .stext');
     for (var i = 0; i < els.length; i++) {
       var el = els[i];
       if (el.getAttribute('data-v')) continue;
